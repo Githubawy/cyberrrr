@@ -21,11 +21,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://omarqasim.is-a.dev"),
   title: {
-    default: "Omar Qasim | Penetration Tester",
+    default: "Omar Qasim | Penetration Tester & AZMUTH Co-Founder",
     template: "%s | Omar Qasim",
   },
   description:
-    "Professional Portfolio of Omar Qasim, Penetration Tester and Security Researcher.",
+    "Omar Qasim, Penetration Tester and Co-Founder & CTO of AZMUTH in Egypt. Explore web security assessments, software projects, and network engineering work.",
   authors: [{ name: "Omar Qasim" }],
   verification: {
     google: "sC9LgfuGY2EMKL-AcjIvlLUfy8EReNP4FQ6b_8XfSYc",
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://omarqasim.is-a.dev",
     siteName: "Omar Qasim",
-    title: "Omar Qasim | Penetration Tester",
+    title: "Omar Qasim | Penetration Tester & AZMUTH Co-Founder",
     description:
-      "Professional Portfolio of Omar Qasim, Penetration Tester and Security Researcher.",
+      "Omar Qasim, Penetration Tester and Co-Founder & CTO of AZMUTH in Egypt. Explore web security assessments, software projects, and network engineering work.",
     images: [
       {
         url: "/profile.jpg",
@@ -60,9 +60,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Omar Qasim | Penetration Tester",
+    title: "Omar Qasim | Penetration Tester & AZMUTH Co-Founder",
     description:
-      "Professional Portfolio of Omar Qasim, Penetration Tester and Security Researcher.",
+      "Omar Qasim, Penetration Tester and Co-Founder & CTO of AZMUTH in Egypt. Explore web security assessments, software projects, and network engineering work.",
     images: ["/profile.jpg"],
   },
 };
@@ -81,10 +81,12 @@ const safeJsonLd = (value: object): string =>
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://omarqasim.is-a.dev/#person",
   name: "Omar Qasim",
-  jobTitle: "Penetration Tester",
+  alternateName: "Omar Mahmoud Qasim",
+  jobTitle: ["Penetration Tester", "Co-Founder & CTO"],
   description:
-    "Penetration Tester and Security Researcher with documented network-infrastructure and application projects.",
+    "Omar Qasim is a Penetration Tester and Co-Founder & CTO of AZMUTH, an Egyptian technology company.",
   url: "https://omarqasim.is-a.dev",
   image: "https://omarqasim.is-a.dev/profile.jpg",
   knowsAbout: [
@@ -101,14 +103,15 @@ const personJsonLd = {
     "https://pro.fiverr.com/s/mmmdVL9",
     "https://contra.com/omar_qasim_ggsaxbpv",
     "https://www.freelancer.com/u/omarqasim55",
-    "https://hackerone.com/omarqasim",
+    "https://hackerone.com/phill0",
     "https://bugcrowd.com/h/phill0",
     "https://yeswehack.com/hunters/OmarQasim",
     "https://app.intigriti.com/researcher/profile/omarqasim",
   ],
   worksFor: {
     "@type": "Organization",
-    name: "Emperial EG",
+    name: "AZMUTH",
+    url: "https://www.linkedin.com/company/azmuth-electronics/",
   },
   alumniOf: {
     "@type": "CollegeOrUniversity",
