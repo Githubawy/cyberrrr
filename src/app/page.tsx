@@ -22,7 +22,7 @@ export default function Home() {
           >
             <h2 className="text-3xl font-bold mb-6 text-text-primary">About Me</h2>
             <p className="text-text-secondary leading-relaxed">
-              I’m Omar Qasim, a Penetration Tester and Co-Founder & CTO of AZMUTH, an Egyptian technology company based in New Cairo. I focus on penetration testing, web application security, and network security. I approach security as a practical problem-solving process: understanding how systems work, identifying weaknesses, validating potential risks in controlled environments, and documenting findings clearly. I'm continuously developing my hands-on skills through security labs, technical projects, and structured experimentation.
+              I’m Omar Qasim, a Penetration Tester and Co-Founder & CTO of AZMUTH, an Egyptian technology company based in New Cairo. I focus on penetration testing, web application security, and network security. I approach security as a practical problem-solving process: understanding how systems work, identifying weaknesses, validating potential risks in controlled environments, and documenting findings clearly. I&apos;m continuously developing my hands-on skills through security labs, technical projects, and structured experimentation.
             </p>
           </motion.div>
         </div>
@@ -34,7 +34,7 @@ export default function Home() {
 
       <section id="contact" className="py-32 px-6 bg-transparent border-t border-border text-center relative z-10">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6">Let's Connect</h2>
+          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6">Let&apos;s Connect</h2>
           <p className="text-text-secondary mb-12 text-lg">
             Looking for a security assessment or a dedicated penetration tester for your project?
           </p>
